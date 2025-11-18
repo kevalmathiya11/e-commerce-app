@@ -1,0 +1,74 @@
+:root {
+  --color-bg: #f8f9fa;
+  --color-text: #333;
+  --color-muted: #666;
+  --color-primary: #2196f3;
+  --color-primary-hover: #1976d2;
+  --radius: 8px;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 2px 20px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  margin: 0 0 12px 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  line-height: 1.3;
+  margin: 0 0 10px 0;
+}
+
+h3 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  margin: 0 0 8px 0;
+}
+
+p {
+  margin: 0 0 12px 0;
+  color: var(--color-muted);
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
